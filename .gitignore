@@ -1,0 +1,14 @@
+# Build artefacts
+*.o
+*.rpm
+Makefile
+moc_*.cpp
+.qmake.stash
+harbour-trackerguard
+
+# Qt Creator / SDK
+*.pro.user
+build-*/
+
+# Translations (regenerate with lupdate)
+translations/*.qm

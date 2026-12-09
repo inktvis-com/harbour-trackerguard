@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=TrackerGuard
+Comment=Warns when a tracker tag follows you
+Icon=harbour-trackerguard
+Exec=harbour-trackerguard
+X-Nemo-Application-Type=silica-qt5
