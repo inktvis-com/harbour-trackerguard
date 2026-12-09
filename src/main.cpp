@@ -33,7 +33,6 @@ int main(int argc, char *argv[])
         QCoreApplication app(argc, argv);
         app.setApplicationName(QStringLiteral("harbour-trackerguard"));
         TrackerScanner scanner(/*headless=*/true);
-        scanner.startBackgroundService(); // no-op in daemon mode; scanner.start() below
         scanner.start();
         return app.exec();
     }
