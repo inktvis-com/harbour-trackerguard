@@ -4,4 +4,5 @@ Name=TrackerGuard
 Comment=Warns when a tracker tag follows you
 Icon=harbour-trackerguard
 Exec=harbour-trackerguard
+Categories=Utility;
 X-Nemo-Application-Type=silica-qt5
