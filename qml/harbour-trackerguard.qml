@@ -1,9 +1,11 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
-import "pages" as Pages
+import "pages"
+import "cover"
 
 ApplicationWindow
 {
-    initialPage: Pages.MainPage { }
-    cover: Qt.resolvedUrl("cover/CoverPage.qml")
+    initialPage: Component { MainPage { } }
+    cover: Component { CoverPage { } }
+    allowedOrientations: Orientation.All
 }
