@@ -1,0 +1,30 @@
+Name: harbour-trackerguard
+Summary: Warns when a tracking tag (AirTag, SmartTag, Tile) follows you
+Version: 0.1.0
+Release: 1
+# The %{_build_qmake_macro} macros are set by the Sailfish SDK (sfdk).
+Group: Applications/System
+License: BSD-3-Clause
+URL: https://github.com/inktvis-com/harbour-trackerguard
+Sources:
+  - '%{name}-%{version}.tar.bz2'
+Description: |
+  %{summary}.
+
+  Scans BLE advertisements via BlueZ for Find My (AirTag), Samsung SmartTag,
+  Tile and Chipolo beacons, and alerts when a tag that is separated from its
+  owner keeps appearing near you over time.
+SetupOptions: -q -n %{name}-%{version}
+RpmLintIgnore:
+  - 'summary-too-long'
+  - 'description-line-too-long'
+Configure: none
+Builder: qmake5
+NoFiles: 0
+Requires:
+  - sailfishsilica-qt5 >= 0.10.26
+Files:
+  - '%{_bindir}/%{name}'
+  - '%{_datadir}/%{name}'
+  - '/usr/lib/systemd/user/harbour-trackerguard.service'
+  - '%{_datadir}/applications/harbour-trackerguard.desktop'
