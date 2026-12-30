@@ -39,4 +39,5 @@ install -D -m 644 systemd/harbour-trackerguard.service \
 %dir %{_datadir}/%{name}
 %{_datadir}/%{name}/qml
 %{_datadir}/%{name}/translations
+%{_datadir}/icons/*/harbour-trackerguard.png
 /usr/lib/systemd/user/harbour-trackerguard.service

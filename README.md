@@ -64,6 +64,14 @@ been tested on hardware yet. Treat advert-format assumptions as
 best-effort-based on public reverse engineering (OpenHaystack/SEEMOO, AirGuard,
 Kismet btle decoders).
 
+## Icons
+
+Launcher icons live in `icons/<W>x<W>/harbour-trackerguard.png` (86x86, 108x108,
+128x128, 172x172, 256x256) and are installed to `/usr/share/icons/<size>/` by
+qmake + the spec file. The SVG source is
+`icons/harbour-trackerguard.svg`; re-render all sizes from it if you change
+the design.
+
 ## License
 
 BSD-3-Clause. See [LICENSE](LICENSE).

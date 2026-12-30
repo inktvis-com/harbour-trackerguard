@@ -21,4 +21,8 @@ qml.path = /usr/share/harbour-trackerguard
 desktop.files = desktop/harbour-trackerguard.desktop
 desktop.path = /usr/share/applications
 
-INSTALLS += qml desktop
+# Launcher icons: icons/86x86/harbour-trackerguard.png etc. -> /usr/share/icons/<size>/
+icons.files = icons
+icons.path = /usr/share/icons
+
+INSTALLS += qml desktop icons

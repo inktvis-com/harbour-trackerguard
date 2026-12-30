@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 1024 1024">
+  <!-- TrackerGuard icon source. Render/export to icons/86x108 ... 256x256. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#104A6A"/>
+      <stop offset="1" stop-color="#051828"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff">
+    <path d="M 182 790 A 330 330 0 0 1 842 790" stroke-opacity="0.92" stroke-width="26"/>
+    <path d="M 62 790 A 450 450 0 0 1 962 790" stroke-opacity="0.59" stroke-width="22"/>
+    <path d="M -58 790 A 570 570 0 0 1 1082 790" stroke-opacity="0.35" stroke-width="18"/>
+  </g>
+  <polygon points="312,470 712,470 512,790" fill="#fff"/>
+  <circle cx="512" cy="430" r="200" fill="#fff"/>
+  <circle cx="512" cy="430" r="78" fill="#E03E3C"/>
+  <circle cx="512" cy="430" r="30" fill="#fff"/>
+</svg>
